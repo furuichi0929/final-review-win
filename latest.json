@@ -1,8 +1,8 @@
 {
-  "version": "7.14",
-  "url": "https://github.com/furuichi0929/final-review-win/releases/download/v7.14/StudyApp-Setup-v7.14.exe",
-  "sha256": "a45f1dad377abadfe0d23c2cfcba8200c74b4433f72be5428b73e688b9b46de0",
-  "size": 5522886,
-  "published": "2027-01-01 21:42",
-  "notes": "桌面版 7.14：\n改进：账号同步 —— 加密钥匙现在存进 IndexedDB，刷新或重开软件后不用再输密码，改动会自动同步上去\n其余同 7.13（账号/端到端加密云同步）"
+  "version": "7.15",
+  "url": "https://github.com/furuichi0929/final-review-win/releases/download/v7.15/StudyApp-Setup-v7.15.exe",
+  "sha256": "21444d96a3b8de19b62e08de201de8829ee1c8f97dc418457779f4dc40f6a8e7",
+  "size": 5523486,
+  "published": "2027-01-01 21:49",
+  "notes": "桌面版 7.15：\n改进：「我的 → 关于本软件」里加了「手机 / 网页版」入口（浏览器里也能用）\n其余同 7.14（账号 + 端到端加密云同步，跨设备互通）"
 }
