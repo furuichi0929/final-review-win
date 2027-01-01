@@ -1,8 +1,8 @@
 {
-  "version": "7.15",
-  "url": "https://github.com/furuichi0929/final-review-win/releases/download/v7.15/StudyApp-Setup-v7.15.exe",
-  "sha256": "21444d96a3b8de19b62e08de201de8829ee1c8f97dc418457779f4dc40f6a8e7",
-  "size": 5523486,
-  "published": "2027-01-01 21:49",
-  "notes": "桌面版 7.15：\n改进：「我的 → 关于本软件」里加了「手机 / 网页版」入口（浏览器里也能用）\n其余同 7.14（账号 + 端到端加密云同步，跨设备互通）"
+  "version": "7.16",
+  "url": "https://github.com/furuichi0929/final-review-win/releases/download/v7.16/StudyApp-Setup-v7.16.exe",
+  "sha256": "c53a011c542fe5c93678bb3135dddadf731d83eb01bba7b4d293f0e2e90d0526",
+  "size": 5764975,
+  "published": "2027-01-01 23:52",
+  "notes": "v7.16：桌面导航改成底部悬浮码头（物理胶囊：弹簧滑动/拖拽回弹/悬停放大/点击涟漪）；桌面首页改版（下一场考试 → 今天 → 接着上次）；账号改基础保护：密保问题重置密码、修改密码、密保设置，AI Key 不上云；手机底栏加同款胶囊；纯哈希 + 限流"
 }
