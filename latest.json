@@ -1,8 +1,8 @@
 {
-  "version": "7.13",
-  "url": "https://github.com/furuichi0929/final-review-win/releases/download/v7.13/StudyApp-Setup-v7.13.exe",
+  "version": "7.12",
+  "url": "https://github.com/furuichi0929/final-review-win/releases/download/v7.12/StudyApp-Setup-v7.12.exe",
   "sha256": "0060be00187c91de4f847003583745626f8350722d0a48ab581a4b5763420e23",
   "size": 5516666,
-  "published": "2027-01-01 20:18",
-  "notes": "测试更新：7.13（内容同 7.12）"
+  "published": "2027-01-01 20:20",
+  "notes": "桌面版 7.12 更新内容：\n新增：软件内自动更新\n改进：桌面横屏界面重做（左侧竖导航、首页两栏看板、生成页四瓦片、科目卡片网格、科目详情与我的页两栏）\n修复：pokedex 主题下文字被图片压住\n新增：桌面快捷键（/ 搜卷子、← → 翻题、空格 翻卡、1/2 打分、F 全屏）、Esc 关弹层、科目卡片 ⋯ 菜单、加宽弹层、全屏顶栏显示科目·卷子、记住窗口位置大小"
 }
