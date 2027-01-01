@@ -1,8 +1,8 @@
 {
-  "version": "7.12",
-  "url": "https://github.com/furuichi0929/final-review-win/releases/download/v7.12/StudyApp-Setup-v7.12.exe",
-  "sha256": "0060be00187c91de4f847003583745626f8350722d0a48ab581a4b5763420e23",
-  "size": 5516666,
-  "published": "2027-01-01 20:20",
-  "notes": "桌面版 7.12 更新内容：\n新增：软件内自动更新\n改进：桌面横屏界面重做（左侧竖导航、首页两栏看板、生成页四瓦片、科目卡片网格、科目详情与我的页两栏）\n修复：pokedex 主题下文字被图片压住\n新增：桌面快捷键（/ 搜卷子、← → 翻题、空格 翻卡、1/2 打分、F 全屏）、Esc 关弹层、科目卡片 ⋯ 菜单、加宽弹层、全屏顶栏显示科目·卷子、记住窗口位置大小"
+  "version": "7.13",
+  "url": "https://github.com/furuichi0929/final-review-win/releases/download/v7.13/StudyApp-Setup-v7.13.exe",
+  "sha256": "6ff8be88576fdfc090297d97c0f8677092e1d4e39ee1f9729cbd1ef248ffe732",
+  "size": 5521423,
+  "published": "2027-01-01 21:34",
+  "notes": "桌面版 7.13：\n新增：「我的」页账号块 —— 注册 / 登录 / 退出 / 立即同步\n新增：端到端加密云同步 —— 学习数据 + API key 用密码派生的密钥（PBKDF2 + AES-GCM）在本地加密后再上传；服务器只存密文\n说明：密码忘了就找不回数据；登录状态 30 天；改动后约 3 秒自动同步；换电脑登录同一账号即可拿回数据\n提示：刷新或重开软件后，第一次「立即同步」需要再输一次密码（加密钥匙不落地）"
 }
