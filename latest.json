@@ -1,8 +1,8 @@
 {
-  "version": "7.17",
-  "url": "https://github.com/furuichi0929/final-review-win/releases/download/v7.17/StudyApp-Setup-v7.17.exe",
-  "sha256": "69f450dd6d6700edf350b6a78a17c6976293e1e142eb1a07fbe68173b3e72ac6",
-  "size": 6570660,
-  "published": "2027-01-02 17:26",
-  "notes": "v7.17：全新蓝色玻璃 Cram 图标；桌面首页「今天」卡放回开刷/开背大按钮；底部导航选中块铺满整格、去掉点击涟漪；考试结束 24 小时自动移除时刻修正；卷子详情「改名」挪到标题旁。"
+  "version": "7.18",
+  "url": "https://github.com/furuichi0929/final-review-win/releases/download/v7.18/StudyApp-Setup-v7.18.exe",
+  "sha256": "4a9ccc4bfc7d35f00a5ed4c29afd004008ec66dc454b4462d00abac5346e1c14",
+  "size": 7015624,
+  "published": "2027-01-02 19:07",
+  "notes": "新增：打开就要先登录或注册（不登录进不去）；注册第 2 步必须设密保问题\n新增：忘记密码改 3 步向导 —— 答对密保、设新密码，成功后自动登录\n新增：更新页重做 —— 更新内容、进度条和按钮在同一页，下载完由你点「立即重启安装」\n改进：图标裁成整块玻璃方块；更新后自动清旧缓存\n修复：同步中点按钮没反应、老账号没密保没指引等几处小毛病"
 }
