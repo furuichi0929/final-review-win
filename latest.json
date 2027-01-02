@@ -1,8 +1,8 @@
 {
-  "version": "7.16",
-  "url": "https://github.com/furuichi0929/final-review-win/releases/download/v7.16/StudyApp-Setup-v7.16.exe",
-  "sha256": "c53a011c542fe5c93678bb3135dddadf731d83eb01bba7b4d293f0e2e90d0526",
-  "size": 5764975,
-  "published": "2027-01-01 23:52",
-  "notes": "v7.16：桌面导航改成底部悬浮码头（物理胶囊：弹簧滑动/拖拽回弹/悬停放大/点击涟漪）；桌面首页改版（下一场考试 → 今天 → 接着上次）；账号改基础保护：密保问题重置密码、修改密码、密保设置，AI Key 不上云；手机底栏加同款胶囊；纯哈希 + 限流"
+  "version": "7.17",
+  "url": "https://github.com/furuichi0929/final-review-win/releases/download/v7.17/StudyApp-Setup-v7.17.exe",
+  "sha256": "69f450dd6d6700edf350b6a78a17c6976293e1e142eb1a07fbe68173b3e72ac6",
+  "size": 6570660,
+  "published": "2027-01-02 17:26",
+  "notes": "v7.17：全新蓝色玻璃 Cram 图标；桌面首页「今天」卡放回开刷/开背大按钮；底部导航选中块铺满整格、去掉点击涟漪；考试结束 24 小时自动移除时刻修正；卷子详情「改名」挪到标题旁。"
 }
